@@ -1,1 +1,2 @@
-Caminos mínimos es un algoritmo que permite determinar la menor distancia entre 2 vértices pertenecientes a un grafo. Su manera de acción es explorar los posibles caminos y luego comparar su distancia. 
+Caminos mínimos 
+Es un algoritmo que permite determinar la menor distancia entre 2 vértices pertenecientes a un grafo. Su manera de acción es explorar los posibles caminos y luego comparar su distancia. 
