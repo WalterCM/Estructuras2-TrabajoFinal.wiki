@@ -1,1 +1,1 @@
-Shortest path.
+Caminos mínimos es un algoritmo que permite determinar la menor distancia entre 2 vértices pertenecientes a un grafo. 
