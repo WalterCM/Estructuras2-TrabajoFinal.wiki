@@ -9,5 +9,6 @@ Si intentáramos ajustar la imagen la deformaríamos y si la recortamos tendría
 
 Costuras :
 Las costuras pueden ser vertical u horizontal. Una costura vertical es un camino de píxeles conectados de arriba a abajo en una imagen con un píxel en cada fila. Una costura horizontal es similar, con la excepción de la conexión de ser de izquierda a derecha. La función de importancia / energía valora un píxel mediante la medición de su contraste con sus píxeles vecinos.
-Informática costuras :
+
+Calculo de Costuras :
 Cálculo de la costura consiste en encontrar el camino de coste mínimo de energía desde un extremo de la imagen a otro. Esto se puede hacer a través de algoritmo de Dijkstra , programación dinámica, o cortes de gráfico .
