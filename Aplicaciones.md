@@ -13,8 +13,7 @@ Las costuras pueden ser vertical u horizontal. Una costura vertical es un camino
 Calculo de Costuras :
 Cálculo de la costura consiste en encontrar el camino de coste mínimo de energía desde un extremo de la imagen a otro. Esto se puede hacer a través de algoritmo de Dijkstra , programación dinámica, o cortes de gráfico .
 
-La programación dinámica
-Es un método de programación que almacena los resultados de las sub-cálculos con el fin de simplificar el cálculo de un resultado más compleja. La programación dinámica se utiliza en la costura talla para calcular costuras.
+Para este algoritmo utilizaremos la programación dinámica que es un método de programación que almacena los resultados de las sub-cálculos con el fin de simplificar el cálculo de un resultado más compleja. La programación dinámica se utiliza en la costura talla para calcular costuras.
 
 Si el intento de calcular una costura vertical (path) de la energía más bajo, para cada píxel en una fila calculamos la energía del píxel actual más la energía de una de las tres posibles píxeles por encima de ella.
 
