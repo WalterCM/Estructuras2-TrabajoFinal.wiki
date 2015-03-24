@@ -22,7 +22,7 @@ Esto se describe mejor por esta imagen:
 ![](http://upload.wikimedia.org/wikipedia/commons/8/8d/DynamicProgrammingLeastEnergyPathB.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/b/b7/DynamicProgrammingLeastEnergyPathC.png)
 
-Lo que vamos a ver básicamente es como de la imagen original
+A continuación los resultados del algoritmo:
 ![](http://upload.wikimedia.org/wikipedia/commons/e/e2/BroadwayTowerSeamCarvingA.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/6/6f/BroadwayTowerSeamCarvingD.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/3/33/BroadwayTowerSeamCarvingE.png)
