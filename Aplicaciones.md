@@ -35,4 +35,7 @@ La planificación del transporte, está involucrado en la evaluación, diseño y
 Google Maps
 En el caso de Google maps hay una aplicación consistente en calcular el camino más corto entre dos nodos. Cuando uno intenta buscar opciones en Google maps para ir de un sitio a otro, eso es en esencia un problema de teoría de grafos que en el caso fundamental está resuelto por el algoritmo de Dijkstra. Este algoritmo, también denominado de caminos mínimos, permite determinar el camino más corto dado un vértice origen al resto de vértices en un grafo con pesos en cada arista.
 
+![](http://arodriguez.blogs.upv.es/files/2008/07/Driving_GoogleMaps.jpg)
+![](http://arodriguez.blogs.upv.es/files/2008/07/Walking_GoogleMaps.jpg)
+
 
