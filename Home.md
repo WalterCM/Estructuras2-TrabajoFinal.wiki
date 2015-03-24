@@ -1,2 +1,12 @@
-Caminos mínimos 
-Es un algoritmo que permite determinar la menor distancia entre 2 vértices pertenecientes a un grafo. Su manera de acción es explorar los posibles caminos y luego comparar su distancia. 
+# Trabajo Final
+
+Este es el wiki del trabajo final
+
+## Grupo 1: 
+
+Capa Macedo Walter
+
+## Tema
+
+Caminos minimos
+
