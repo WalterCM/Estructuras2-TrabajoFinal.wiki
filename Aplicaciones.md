@@ -24,5 +24,5 @@ Esto se describe mejor por esta imagen:
 
 Lo que vamos a ver básicamente es como de la imagen original
 ![](http://upload.wikimedia.org/wikipedia/commons/e/e2/BroadwayTowerSeamCarvingA.png)
-![]
-![]
+![](http://upload.wikimedia.org/wikipedia/commons/6/6f/BroadwayTowerSeamCarvingD.png)
+![](http://upload.wikimedia.org/wikipedia/commons/3/33/BroadwayTowerSeamCarvingE.png)
