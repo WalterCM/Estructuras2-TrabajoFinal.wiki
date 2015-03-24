@@ -21,3 +21,8 @@ Esto se describe mejor por esta imagen:
 ![](http://upload.wikimedia.org/wikipedia/commons/1/14/DynamicProgrammingLeastEnergyPathA.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/8/8d/DynamicProgrammingLeastEnergyPathB.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/b/b7/DynamicProgrammingLeastEnergyPathC.png)
+
+Lo que vamos a ver básicamente es como de la imagen original
+![](http://upload.wikimedia.org/wikipedia/commons/e/e2/BroadwayTowerSeamCarvingA.png)
+![]
+![]
