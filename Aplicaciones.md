@@ -1,4 +1,4 @@
-### Seam carving (Reescalado de Imagen)
+## Seam carving (Reescalado de Imagen)
 Es un algoritmo para cambiar el tamaño de imagen.
 Funciona mediante el establecimiento de una serie de costuras (caminos de menor importancia) en una imagen y automáticamente elimina las costuras para reducir tamaño de la imagen o inserta costuras para extenderla. Seam Carving también permite áreas que definen de forma manual en el que los píxeles no se pueden modificar, y cuenta con la capacidad de eliminar objetos completos de fotografías.
 El objetivo del algoritmo es para mostrar imágenes sin distorsión en diversos medios de comunicación (teléfonos celulares, PDAs) que utilizan estándares de documentos, como HTML, que ya soporta cambios dinámicos en el diseño de página y el texto, pero no imágenes.
@@ -27,3 +27,12 @@ A continuación los resultados del algoritmo:
 ![](http://upload.wikimedia.org/wikipedia/commons/e/e2/BroadwayTowerSeamCarvingA.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/6/6f/BroadwayTowerSeamCarvingD.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/3/33/BroadwayTowerSeamCarvingE.png)
+
+## La planificación del transporte 
+
+La planificación del transporte, está involucrado en la evaluación, diseño y la ubicación de instalaciones del transporte (generalmente calles , carreteras , carriles para bicicletas y transporte público líneas).
+![](http://www.google.com.pe/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0CAgQjRw&url=https%3A%2F%2Fasignaturas.usb.ve%2Fosmosis%2Fdokeos%2FPL7481%2F&ei=ifcRVfWfFoWlNsT_g6gC&psig=AFQjCNGxSqDWnBtJTtAKrhXe7ynVuUPxxA&ust=1427327241457400)
+Google Maps
+En el caso de Google maps hay una aplicación consistente en calcular el camino más corto entre dos nodos. Cuando uno intenta buscar opciones en Google maps para ir de un sitio a otro, eso es en esencia un problema de teoría de grafos que en el caso fundamental está resuelto por el algoritmo de Dijkstra. Este algoritmo, también denominado de caminos mínimos, permite determinar el camino más corto dado un vértice origen al resto de vértices en un grafo con pesos en cada arista.
+
+
