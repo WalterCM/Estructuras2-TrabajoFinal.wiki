@@ -31,7 +31,7 @@ A continuación los resultados del algoritmo:
 ## La planificación del transporte 
 
 La planificación del transporte, está involucrado en la evaluación, diseño y la ubicación de instalaciones del transporte (generalmente calles , carreteras , carriles para bicicletas y transporte público líneas).
-![](http://www.google.com.pe/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0CAgQjRw&url=https%3A%2F%2Fasignaturas.usb.ve%2Fosmosis%2Fdokeos%2FPL7481%2F&ei=ifcRVfWfFoWlNsT_g6gC&psig=AFQjCNGxSqDWnBtJTtAKrhXe7ynVuUPxxA&ust=1427327241457400)
+![](http://www.elcorreo.com/RC/201009/14/Media/red-basica-p--647x489.jpg)
 Google Maps
 En el caso de Google maps hay una aplicación consistente en calcular el camino más corto entre dos nodos. Cuando uno intenta buscar opciones en Google maps para ir de un sitio a otro, eso es en esencia un problema de teoría de grafos que en el caso fundamental está resuelto por el algoritmo de Dijkstra. Este algoritmo, también denominado de caminos mínimos, permite determinar el camino más corto dado un vértice origen al resto de vértices en un grafo con pesos en cada arista.
 
@@ -39,7 +39,10 @@ La imagen muestra el resultado de la ruta, conduciendo por el centro de la ciuda
 
 ![](http://arodriguez.blogs.upv.es/files/2008/07/Driving_GoogleMaps.jpg)
 
-La imagen muestra el resultado de la ruta, conduciendo por el centro de la ciudad. En este resultado se han tenido en cuenta las vías rápidas y el sentido de circulación de las calles.
+
+
+La siguiente imagen muestra el resultado para el mismo conjunto de puntos de paso pero caminando. Todas las calles son de doble dirección.
+
 
 
 
