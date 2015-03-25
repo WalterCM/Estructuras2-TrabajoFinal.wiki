@@ -3,7 +3,6 @@ Es un problema recurrente en la teoría de los grafos que consiste en encontrar 
 ## Terminología
 
 Vértices: Se le llama vértice a cada uno de los nodos del grafo.
-
 Arista:  Es la conexión entre dos vértices. Estos dos vértices se consideran adyacentes.  
 Camino: Es una secuencia de vértices conectados.  
 Grafo dirigido: Es un grafo en el que sus aristas permiten su paso en ambos sentidos.  
