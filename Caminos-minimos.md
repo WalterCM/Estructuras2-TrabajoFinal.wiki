@@ -22,7 +22,7 @@ Caminos mínimos de todos los pares: Esta variación consiste en hallar los cami
 
 ## Algoritmos:
 
-Algoritmo de Djikstra:   
+Algoritmo de Dijkstra:   
 Algoritmo de Bellman–Ford:  
 Algoritmo de busqueda A*:  
 Algoritmo de Floyd–Warshall:  
