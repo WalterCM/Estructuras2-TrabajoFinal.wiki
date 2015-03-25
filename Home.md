@@ -1,8 +1,6 @@
-# Trabajo Final
-
 Este es el wiki del trabajo final.
 
-## Grupo 1: 
+## Integrantes: 
 
 Capa Macedo, Walter Javier  
 Challhua Reynoso, Jefferson Romario   
