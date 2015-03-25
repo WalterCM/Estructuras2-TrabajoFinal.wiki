@@ -1,6 +1,6 @@
 # Trabajo Final
 
-Este es el wiki del trabajo final
+Este es el wiki del trabajo final.
 
 ## Grupo 1: 
 
@@ -10,5 +10,5 @@ Quintana Vásquez, Alex Alberto
 
 ## Tema
 
-Caminos minimos
+Caminos mínimos
 
