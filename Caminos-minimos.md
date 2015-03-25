@@ -25,7 +25,7 @@ Es un problema recurrente en la teoría de los grafos que consiste en encontrar 
 ## Algoritmos:
 
 **Algoritmo de Dijkstra.**  
-Algoritmo de Bellman–Ford.**  
+**Algoritmo de Bellman–Ford.**  
 Algoritmo de busqueda A*.  
 Algoritmo de Floyd–Warshall. 
 Algoritmo de Johnson. 
