@@ -1,6 +1,6 @@
-1. Existe un arbol de caminos minimos existe en todo grafo.
+1. Existe un árbol de caminos mínimos existe en todo grafo.
 
-2. Se puede representar todo arbol de caminos minimos con dos arreglos, uno de distancias y otro de aristas.  
+2. Se puede representar todo árbol de caminos mínimos con dos arreglos; uno de distancias y otro de aristas.  
 ![Propiedad 2](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/propiedades/repersentation.png)
 
 3. Todos los algoritmos requieren de un metodo de relajacion.  
