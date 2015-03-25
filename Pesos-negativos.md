@@ -15,3 +15,9 @@ Siendo V la cantidad de vertices,
 
 - Inicializa las distancias desde la fuente a infinito, excepto por la distancia con el mismo vertice que deberia ser 0.  
 - Repite V veces: Relaja cada arista.
+
+## Encontrando un ciclo negativo
+
+*Observacion:* Si hay un ciclo negativo, el algoritmo de Bellman-Ford se queda atrapado en un loop infinito, actualizando distancias y aristas infinitamente.
+
+*Proposicion:* Si un vertice v es actualizado en la fase v, entonces existe un ciclo negativo.
