@@ -1,18 +1,18 @@
-Es un problema recurrente en la teoria de los grafos que consiste en encontrar el camino mas corto entre 2 vertices del mismo grafo.
+Es un problema recurrente en la teoría de los grafos que consiste en encontrar el camino mas corto entre 2 vértices del mismo grafo.
 
-## Terminologia
+## Terminología
 
-Vertices: Se le llama vertice a cada uno de los nodos del grafo.  
-Arista:  Es la conexion entre dos vertices. Estos dos vertices se consideran adyacentes.  
-Camino: Es una secuencia de vertices conectados.  
-Grafo dirigido:  
-Grafo no dirigido:
+Vértices: Se le llama vértice a cada uno de los nodos del grafo.  
+Arista:  Es la conexión entre dos vértices. Estos dos vértices se consideran adyacentes.  
+Camino: Es una secuencia de vértices conectados.  
+Grafo dirigido: Es un grafo en el que sus aristas permiten su paso en ambos sentidos.  
+Grafo no dirigido: Es un grafo en el que sus aristas permiten su paso solo en un sentido.
 
 ## Variaciones del problema:
 
-Caminos minimo de una sola fuente:  
-Caminos minimo de un solo destino:  
-Caminos minimos de todos los pares:  
+Caminos mínimo de una sola fuente:  
+Caminos mínimo de un solo destino:  
+Caminos mínimos de todos los pares:  
 
 ## Algoritmos:
 
