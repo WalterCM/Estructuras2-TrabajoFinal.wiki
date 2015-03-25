@@ -36,3 +36,8 @@ Algoritmo de Viterbi:
 Primero se crea una clase que representa las aristas dirigidas. TIenen como campos de clase, el vertice inicial, el vertice final y el tamaño o peso de la arista.
 
 ![API de la arista](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api1.png)
+
+Luego se crea una clase para el grafo de aristas dirigidas, el cual almacenara las aristas en un arreglo de listas.  
+Cada indice del arreglo tendra una lista de aristas que parten desde el vertice que es representado por dicho indice. Por ejemplo, en el indice 0, estaran todas las aristas que pareten del vertice 0.
+
+![API del grafo](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api2.png)
