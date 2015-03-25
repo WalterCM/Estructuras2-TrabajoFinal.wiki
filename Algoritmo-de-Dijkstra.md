@@ -47,3 +47,7 @@ Para cuando se llega al vertice objetivo (sink), se habra completado el algoritm
 Hay muchas formas de implementar el algoritmo de Dijkstra en codigo que pueden varian aun mas dependiendo del lenguaje de programacion usado. Para implementarlo en C++, nosotros usamos una cola de prioridad indexada que ordena a las distancias de forma creciente.
 
 ![Imagen de implementacion](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/im1.png)
+
+Asi es como se ve la funcion de relajacion dentro del algoritmo.
+
+![Imagen de implementacion](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/im2.png)
