@@ -47,3 +47,11 @@ El API del propio algoritmo posee un arreglo donde se guardan las distancias mas
 Ademas posee un vector de aristas donde se guardan las aristas que pertenecen al camino mas corto hacia cualquier vertice, es decir que por cada indice se guardara la arista de la cual provino y que es parte del camino mas corto.
 
 ![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api3.png)
+
+Aqui un ejemplo de un cliente.
+
+![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api4.png)
+
+Y los resultados se verian asi:
+
+![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api5.png)
