@@ -54,4 +54,4 @@ Aqui un ejemplo de un cliente.
 
 Y los resultados se verian asi:
 
-![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api5.png)
+![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/results.png)
