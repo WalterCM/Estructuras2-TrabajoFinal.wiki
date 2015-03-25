@@ -54,5 +54,6 @@ Para poder modelar el comportamiento de este algoritmo: Dijkstra-Montecarlo, se 
 Se muestran las paredes (líneas solidas), mientras que las puertas por donde el Robot puede navegar hasta encontrar su objetivo se muestra mediante las líneas punteadas. Para encontrar el camino más corto dentro del laberinto, se utilizara el algoritmo de Dijkstra y la teoría de grafos. A continuación se muestra el camino que siguió el robot navegando en el laberinto.
 
 ![](https://lh5.googleusercontent.com/-uuXbJjCistI/VRIHxEck1EI/AAAAAAAAADM/mNQRrj5SxM4/w294-h587-no/Dibujo.jpg)
+![](https://lh4.googleusercontent.com/-iotGRZix2fA/VRIH1_U_JZI/AAAAAAAAADU/VPghVpUuZPQ/w381-h211-no/Dibujo.jpg)
 
 
