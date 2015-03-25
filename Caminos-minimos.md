@@ -11,11 +11,11 @@ Grafo no dirigido: Es un grafo en el que sus aristas permiten su paso solo en un
 ## Variaciones del problema:
 
 Caminos mínimo de una sola fuente:  Esta variación consiste en hallar, desde un punto de partida, los caminos  
-                                    más cortos hacía los demás vértices.
+                                    más cortos hacía los demás vértices.  
 Caminos mínimo de un solo destino:  Esta variación consiste en hallar, desde todos los vértices, los  
-                                    caminos más cortos hacía un solo vértice.
+                                    caminos más cortos hacía un solo vértice.  
 Caminos mínimos de todos los pares: Esta variación consiste en hallar los caminos más cortos que conecten a  
-                                    todos los vértices entre sí.
+                                    todos los vértices entre sí.  
 
 ## Algoritmos:
 
