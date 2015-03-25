@@ -27,8 +27,8 @@ Es un problema recurrente en la teoría de los grafos que consiste en encontrar 
 **Algoritmo de Dijkstra.**  
 **Algoritmo de Bellman–Ford.**  
 Algoritmo de busqueda A*.  
-Algoritmo de Floyd–Warshall. 
-Algoritmo de Johnson. 
+Algoritmo de Floyd–Warshall.   
+Algoritmo de Johnson.   
 Algoritmo de Viterbi.  
 
 ## API
