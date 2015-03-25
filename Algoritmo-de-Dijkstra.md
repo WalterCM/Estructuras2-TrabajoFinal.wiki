@@ -29,7 +29,7 @@ Se realiza lo mismo para el 4.
 
 Ahora solo nos queda preocuparnos por los vertices 5, 2, 3 y 6.
 
-La cola de prioridad los ordena por distancia, por lo tanto el siguiente vertice es 5.
+El arbol los ordena por distancia, por lo tanto el siguiente vertice es 5.
 Se relajan las aristas que salen del 5 y se actualizan las 2 nuevas distancias y aristas.  
 ![demo6](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo6.png)
 
@@ -41,3 +41,9 @@ Y el 3.
 
 Para cuando se llega al vertice objetivo (sink), se habra completado el algoritmo. Se obtiene entonces el arbol de caminos minimos en forma de lista.  
 ![demo9](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo9.png)
+
+## Implementacion
+
+Hay muchas formas de implementar el algoritmo de Dijkstra en codigo que pueden varian aun mas dependiendo del lenguaje de programacion usado. Para implementarlo en C++, nosotros usamos una cola de prioridad indexada que ordena a las distancias de forma creciente.
+
+![Imagen de implementacion](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/im1.png)
