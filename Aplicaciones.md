@@ -62,5 +62,26 @@ Simulación de la navegación del Robot en una ruta establecida mediante Localiz
 
 Monte Carlo Localization (MCL): es un algoritmo para robots. El cual usa un mapa del entorno, este algoritmo estima la posición y la orientación de un robot a medida que se mueve y detecta el medio ambiente.
 
+## Enrutamiento
+
+Es la función de buscar un camino entre todos los posibles en una red de paquetes cuyas topologías poseen una gran conectividad. 
+Mejor Ruta: Entendemos por mejor ruta aquella que cumple las siguientes condiciones:
+Consigue mantener acotado el retardo entre pares de nodos de la red.
+Consigue ofrecer altas cadencias efectivas independientemente del retardo medio de tránsito
+Permite ofrecer el menor costo.
+El criterio más sencillo es elegir el camino más corto, es decir la ruta que pasa por el menor número de nodos. Una generalización de este criterio es el de “coste mínimo”. 
+Enrutamiento adaptivo con algoritmos distribuidos
+El encaminamiento mediante algoritmos distribuidos constituye el prototipo de modelo de encaminamiento adaptativo. Los algoritmos se ejecutan en los nodos de la red con los últimos datos que han recibido sobre su estado y convergen rápidamente optimizando sus nuevas 
+Existen dos tipos principales de algoritmos de encaminamiento adaptativo distribuido:
+Algoritmos por “vector de distancias”
+Estos métodos utilizan el algoritmo de Bellman-Ford. Busca la ruta de menor coste por el método de búsqueda indirecta. El vector de distancias asociado al nodo de una red, es un paquete de control que contiene la distancia a los nodos de la red conocidos hasta el momento.
+Cada nodo envía a sus vecinos las distancias que conoce a través de este paquete. Los nodos vecinos examinan esta información y la comparan con la que ya tienen, actualizando su tabla de encaminamiento.
+Ejemplos de protocolos por vector de distancias: RIP, IGRP.
+
+Algoritmos de “estado de enlace”
+Este tipo de encaminamiento se basa en que cada nodo llegue a conocer la topología de la red y los costes (retardos) asociados a los enlaces, para que a partir de estos datos, pueda obtener el árbol y la tabla de encaminamiento tras aplicar el algoritmo de coste mínimo (algoritmo de Dijkstra) al grafo de la red.
+Los protocolos estado de enlace incluyen OSPF e IS-IS.
+
+
 
 
