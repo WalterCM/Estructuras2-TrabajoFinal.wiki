@@ -1,5 +1,7 @@
 Es un problema recurrente en la teoría de los grafos que consiste en encontrar el camino mas corto entre vértices del mismo grafo.
 
+![ejemplo de caminos minimos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp1.png)
+
 ## Terminología
 
 Vértices: Se le llama vértice a cada uno de los nodos del grafo.  
