@@ -49,7 +49,7 @@ Navegación del robot significa la capacidad del robot para determinar su propia
 Se presenta un algoritmo para la planeación y optimización de rutas en un robot móvil. Este algoritmo se desarrolló utilizando una técnica basada en el algoritmo de Dijkstra para la planeación de rutas y el algoritmo de localización de Montecarlo (Montecarlo Localization ó MCL) para optimizar la ruta.
 Para poder modelar el comportamiento de este algoritmo: Dijkstra-Montecarlo, se construye el ambiente por el cual el Robot tendrá que navegar. En éste laberinto, el robot navegará desde el inicio (nodo 1) hasta alcanzar la meta (en este caso el nodo 25).
 
-![](https://lh4.googleusercontent.com/-rXzkRRfxChM/VRIDg6BjSYI/AAAAAAAAACY/G_BD-r_XYY4/w396-h200-no/Dibujo.jpg)  ![](![](https://lh4.googleusercontent.com/-rXzkRRfxChM/VRIDg6BjSYI/AAAAAAAAACY/G_BD-r_XYY4/w396-h200-no/Dibujo.jpg))
+![](https://lh4.googleusercontent.com/-rXzkRRfxChM/VRIDg6BjSYI/AAAAAAAAACY/G_BD-r_XYY4/w396-h200-no/Dibujo.jpg)  ![](http://www.zappablamma.com/zb/wp-content/uploads/2010/06/DO-THE-ROBOT-editd-sm.jpg)
 
 
 
