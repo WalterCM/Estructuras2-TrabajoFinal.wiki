@@ -1,5 +1,7 @@
 
-***
+Las aplicaciones del algoritmo de Dijkstra son muy diversas y de gran importancia en distintas áreas del conocimiento. 
+A continuación vamos a presentar algunas de ellas.
+
 ## Seam carving (Reescalado de Imagen)
 Es un algoritmo para cambiar el tamaño de imagen.
 Funciona mediante el establecimiento de una serie de costuras (caminos de menor importancia) en una imagen y automáticamente elimina las costuras para reducir tamaño de la imagen o inserta costuras para extenderla. Seam Carving también permite áreas que definen de forma manual en el que los píxeles no se pueden modificar, y cuenta con la capacidad de eliminar objetos completos de fotografías.
