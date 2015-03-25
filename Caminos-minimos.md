@@ -41,3 +41,9 @@ Luego se crea una clase para el grafo de aristas dirigidas, el cual almacenara l
 Cada indice del arreglo tendra una lista de aristas que parten desde el vertice que es representado por dicho indice. Por ejemplo, en el indice 0, estaran todas las aristas que pareten del vertice 0.
 
 ![API del grafo](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api2.png)
+
+El API del propio algoritmo posee un arreglo donde se guardan las distancias mas cortas desde el source hasta todos los vertices.
+
+Ademas posee un vector de aristas donde se guardan las aristas que pertenecen al camino mas corto hacia cualquier vertice, es decir que por cada indice se guardara la arista de la cual provino y que es parte del camino mas corto.
+
+![API de caminos cortos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api3.png)
