@@ -1,3 +1,5 @@
+
+***
 ## Seam carving (Reescalado de Imagen)
 Es un algoritmo para cambiar el tamaño de imagen.
 Funciona mediante el establecimiento de una serie de costuras (caminos de menor importancia) en una imagen y automáticamente elimina las costuras para reducir tamaño de la imagen o inserta costuras para extenderla. Seam Carving también permite áreas que definen de forma manual en el que los píxeles no se pueden modificar, y cuenta con la capacidad de eliminar objetos completos de fotografías.
@@ -47,5 +49,6 @@ Navegación del robot significa la capacidad del robot para determinar su propia
 Se presenta un algoritmo para la planeación y optimización de rutas en un robot móvil. Este algoritmo se desarrolló utilizando una técnica basada en el algoritmo de Dijkstra para la planeación de rutas y el algoritmo de localización de Montecarlo (Montecarlo Localization ó MCL) para optimizar la ruta.
 Para poder modelar el comportamiento de este algoritmo: Dijkstra-Montecarlo, se construye el ambiente por el cual el Robot tendrá que navegar. En éste laberinto, el robot navegará desde el inicio (nodo 1) hasta alcanzar la meta (en este caso el nodo 25).
 
+![](https://plus.google.com/u/0/photos/117231860630599044712/albums/6129965904049451089/6129965906671126914)
 
 
