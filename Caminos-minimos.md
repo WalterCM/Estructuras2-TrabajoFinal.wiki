@@ -1,4 +1,4 @@
-Es un problema recurrente en la teoría de los grafos que consiste en encontrar el camino mas corto entre 2 vértices del mismo grafo.
+Es un problema recurrente en la teoría de los grafos que consiste en encontrar el camino mas corto entre vértices del mismo grafo.
 
 ## Terminología
 
