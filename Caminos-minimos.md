@@ -30,3 +30,9 @@ Algoritmo de busqueda A*:
 Algoritmo de Floyd–Warshall:  
 Algoritmo de Johnson:  
 Algoritmo de Viterbi:  
+
+## API
+
+Primero se crea una clase que representa las aristas dirigidas. TIenen como campos de clase, el vertice inicial, el vertice final y el tamaño o peso de la arista.
+
+![API de la arista](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/caminos-minimos/sp_api1.png)
