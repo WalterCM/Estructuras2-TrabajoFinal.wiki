@@ -1,5 +1,5 @@
 
-Las aplicaciones del algoritmo de Dijkstra son muy diversas y de gran importancia en distintas áreas del conocimiento. 
+Las aplicaciones de los algoritmos de caminos minimos son muy diversas y de gran importancia en distintas áreas del conocimiento. 
 A continuación vamos a presentar algunas de ellas.
 
 ## Seam carving (Reescalado de Imagen)
