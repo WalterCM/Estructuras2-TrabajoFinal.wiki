@@ -10,7 +10,7 @@ El algoritmo de Dijkstra es una variacion del algoritmo generico de caminos mini
 
 ## Ejemplo
 
-En este ejemplo queremos hallar el camino mas corto desde el vertice 0 hasta el vertice 6.
+En este ejemplo queremos hallar los caminos mas cortos partiendo del vertice 0.
 
 Se empieza desde el vertice 0 y se revisan las aristas que parten desde el vertice, es decir 1, 7, 4.  
 ![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
