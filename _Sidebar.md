@@ -2,4 +2,5 @@
 [![Caminos minimos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Button/caminos.png)](https://github.com/WalterCM/Estructuras2-TrabajoFinal/wiki/Caminos-minimos)   
 [![Propiedades](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Button/propiedades.png)](https://github.com/WalterCM/Estructuras2-TrabajoFinal/wiki/Propiedades-de-caminos-minimos)  
 [![Algoritmo de Dijkstra](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Button/dijkstra.png)](https://github.com/WalterCM/Estructuras2-TrabajoFinal/wiki/Algoritmo-de-Dijkstra)  
+[![Pesos negativos](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Button/negativos.png)](https://github.com/WalterCM/Estructuras2-TrabajoFinal/wiki/Pesos-negativos)  
 [![Aplicaciones](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Button/aplicaciones.png)](https://github.com/WalterCM/Estructuras2-TrabajoFinal/wiki/Aplicaciones)
