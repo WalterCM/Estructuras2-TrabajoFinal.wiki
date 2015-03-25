@@ -51,3 +51,8 @@ Hay muchas formas de implementar el algoritmo de Dijkstra en codigo que pueden v
 Asi es como se ve la funcion de relajacion dentro del algoritmo.
 
 ![Imagen de implementacion](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/im2.png)
+
+## Caracteristicas
+
+- Se usa para problemas en donde los pesos (o distancias) de las aristas no son negativos.
+- La velocidad del algoritmo depende de la implementacion de la cola de prioridad (arreglo desordenado, binary heap, d-way heap, Fibonacci heap).
