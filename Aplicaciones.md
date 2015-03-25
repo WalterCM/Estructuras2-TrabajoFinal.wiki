@@ -54,6 +54,11 @@ Para poder modelar el comportamiento de este algoritmo: Dijkstra-Montecarlo, se 
 Se muestran las paredes (líneas solidas), mientras que las puertas por donde el Robot puede navegar hasta encontrar su objetivo se muestra mediante las líneas punteadas. Para encontrar el camino más corto dentro del laberinto, se utilizara el algoritmo de Dijkstra y la teoría de grafos. A continuación se muestra el camino que siguió el robot navegando en el laberinto.
 
 ![](https://lh5.googleusercontent.com/-uuXbJjCistI/VRIHxEck1EI/AAAAAAAAADM/mNQRrj5SxM4/w294-h587-no/Dibujo.jpg)
+En el caso la ruta más corta es; 1,2,7,8,13,12,17,18,23,24,25 . Una vez obtenida se traza la trayectoria por la cual navegara el Robot. 
 ![](https://lh4.googleusercontent.com/-iotGRZix2fA/VRIH1_U_JZI/AAAAAAAAADU/VPghVpUuZPQ/w381-h211-no/Dibujo.jpg)
+Simulación de la navegación del Robot en una ruta establecida mediante Localización Monte Carlo.
+
+Monte Carlo Localization (MCL): es un algoritmo para robots. El cual usa un mapa del entorno, este algoritmo estima la posición y la orientación de un robot a medida que se mueve y detecta el medio ambiente.
+
 
 
