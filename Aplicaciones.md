@@ -38,14 +38,14 @@ En el caso de Google maps hay una aplicación consistente en calcular el camino 
 La imagen muestra el resultado de la ruta, conduciendo por el centro de la ciudad. En este resultado se han tenido en cuenta las vías rápidas y el sentido de circulación de las calles.
 
 ![](http://arodriguez.blogs.upv.es/files/2008/07/Driving_GoogleMaps.jpg)
-
-
-
 La siguiente imagen muestra el resultado para el mismo conjunto de puntos de paso pero caminando. Todas las calles son de doble dirección.
-
-
-
-
 ![](http://arodriguez.blogs.upv.es/files/2008/07/Walking_GoogleMaps.jpg)
+
+## Navegación del Robot
+
+Navegación del robot significa la capacidad del robot para determinar su propia posición en su marco de referencia y luego planificar un camino hacia alguna localización meta. Para navegar en su entorno, el robot o cualquier otro dispositivo de movilidad requieren la representación, es decir, un mapa del entorno y la capacidad de interpretar esa representación.
+Se presenta un algoritmo para la planeación y optimización de rutas en un robot móvil. Este algoritmo se desarrolló utilizando una técnica basada en el algoritmo de Dijkstra para la planeación de rutas y el algoritmo de localización de Montecarlo (Montecarlo Localization ó MCL) para optimizar la ruta.
+Para poder modelar el comportamiento de este algoritmo: Dijkstra-Montecarlo, se construye el ambiente por el cual el Robot tendrá que navegar. En éste laberinto, el robot navegará desde el inicio (nodo 1) hasta alcanzar la meta (en este caso el nodo 25).
+
 
 
