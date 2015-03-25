@@ -1,4 +1,4 @@
-El algoritmo de Dijkstra es un algoritmo de caminos minimos propuesto por Edsgerr Dijkstra en 1959.
+El algoritmo de Dijkstra es un algoritmo de caminos minimos propuesto por Edsger Dijkstra en 1959.
 
 El algoritmo de Dijkstra es una variacion del algoritmo generico de caminos minimos y se considera una mejora considerable porque propone los vertices por donde se realiza el metodo de relajacion, reduciendo asi el tiempo de ejecucion y aumentando las posibilidades aplicativas.
 
