@@ -10,14 +10,18 @@ Algoritmo basico:
 
 ![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo2](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo2.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo3](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo3.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo4](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo4.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo5](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo5.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo6](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo6.png)
 
-![demo1](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo1.png)
+![demo7](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo7.png)
+
+![demo8](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo8.png)
+
+![demo9](https://github.com/WalterCM/Estructuras2-TrabajoFinal/blob/master/Wiki/Images/dijkstra/demo9.png)
